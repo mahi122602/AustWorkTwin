@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+env/
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Power BI
+*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
